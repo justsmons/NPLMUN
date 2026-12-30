@@ -422,13 +422,13 @@ button {
 /* REGISTER AND PRESS */
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(1, minmax(0, 1fr));
     gap: 14px;
 }
 
 .action-card {
     display: flex;
-    min-height: 155px;
+    min-height: 92px;
     flex-direction: column;
     align-items: flex-start;
     justify-content: space-between;
@@ -638,13 +638,13 @@ button {
 /* RESOURCES */
 .resource-grid {
     display: grid;
-    grid-template-columns: repeat(1, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
 }
 
 .resource-card {
     display: flex;
-    min-height: 116px;
+    min-height: 72px;
     align-items: center;
     gap: 16px;
     padding: 21px;
@@ -653,6 +653,10 @@ button {
     background: var(--white);
     box-shadow: 0 5px 18px rgba(16,42,86,.04);
     transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.resource-card h3 {
+    font-size: 110%;
 }
 
 .resource-card:hover {
@@ -931,6 +935,8 @@ button {
 }
 
 .button, .committee-button, .resource-card {
+    text-align: center;
+    font-size: 90%;
     transition-timing-function: cubic-bezier(.2,.7,.2,1);
 }
 
