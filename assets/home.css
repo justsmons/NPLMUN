@@ -31,7 +31,7 @@ body {
     background-color: #18395f;
     background-image:
         linear-gradient(180deg, rgba(16,43,78,.08), rgba(7,20,43,.48)),
-        radial-gradient(ellipse at 75% 30%, rgba(162,202,245,.2), transparent 48%),
+        radial-gradient(ellipse at 75% 30%, rgba(162,202,245,.2), transparent 0%),
         var(--page-background);
     background-attachment: fixed, fixed, fixed;
     background-position: center, center, center;
@@ -1194,7 +1194,7 @@ dialog::backdrop {
     }
 
     .section {
-        padding: 72px 0;
+        padding: 42px 0;
     }
 
     .section-heading {
