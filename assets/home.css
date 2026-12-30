@@ -51,7 +51,9 @@ body::before {
     pointer-events: none;
     transition: opacity 600ms ease;
 }
-
+a {
+  text-decoration: none;
+}
 html.is-past-hero body::before {
     opacity: 1;
 }
@@ -479,7 +481,8 @@ button {
 /* EXECUTIVE BOARD */
 .board-rows {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-content: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
 }
 
@@ -506,11 +509,20 @@ button {
 }
 
 .board-card-top {
+    margin-top: 20px;
+    transform: scale(0.28);
     display: flex;
     min-height: 136px;
+    max-height: 136px;
     align-items: center;
     justify-content: center;
     background: linear-gradient(145deg, #e6edf6, #f7f9fc);
+}
+
+.portrait {
+    height: auto;
+    transform: scale(0.2);
+    border-radius: 100%;
 }
 
 .portrait-placeholder {
@@ -584,7 +596,7 @@ button {
 
 .committee-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(1, minmax(0, 1fr));
     gap: 13px;
 }
 
@@ -626,7 +638,7 @@ button {
 /* RESOURCES */
 .resource-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(1, minmax(0, 1fr));
     gap: 16px;
 }
 
@@ -859,7 +871,7 @@ button {
 }
 
 .section > .wrap .board-card-top {
-    background: linear-gradient(145deg, rgba(255,255,255,.1), rgba(255,255,255,.025));
+    background: transparent;
 }
 
 .about-layout {

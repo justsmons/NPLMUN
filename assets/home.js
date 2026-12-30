@@ -119,4 +119,4 @@ const heroEyebrow = hero.querySelector(".eyebrow");
     document.querySelector("[data-close-dialog]").addEventListener("click", () => committeeDialog.close());
     committeeDialog.addEventListener("click", (event) => {
       if (event.target === committeeDialog) committeeDialog.close();
-    });
+    })
