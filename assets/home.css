@@ -976,6 +976,10 @@ button {
     text-decoration: none;
 }
 
+.credits  {
+    color:#7b9cda;
+}
+
 /* COMMITTEES DIALOG */
 dialog {
     width: min(540px, calc(100% - 32px));
